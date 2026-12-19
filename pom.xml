@@ -22,7 +22,7 @@
         <spring-modulith.version>2.2.0</spring-modulith.version>
         <commons-validator.version>1.11.0</commons-validator.version>
         <archunit.version>1.5.1</archunit.version>
-        <wiremock.version>3.13.2</wiremock.version>
+        <wiremock.version>3.13.3</wiremock.version>
     </properties>
 
     <dependencyManagement>
